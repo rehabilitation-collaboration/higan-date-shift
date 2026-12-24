@@ -8,7 +8,7 @@ STATIONS = ["abashiri", "nemuro", "suttsu", "yamagata", "ishinomaki", "fushiki",
             "tadotsu", "naze", "ishigaki"]
 THEN, NOW = range(1901, 1931), range(1991, 2021)
 NBOOT, SEED = 4000, 20261225
-ROLL = {"heat": 0, "cold": 120}      # start the year on 1 May for cold, so that the trough lies inside it
+ROLL = {"heat": 0, "cold": 120}      # days by which the year is turned for cold, so that the trough and the spring rise lie inside it
 
 
 def value(text):

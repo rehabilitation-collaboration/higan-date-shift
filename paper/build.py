@@ -1,5 +1,5 @@
 """template.md の {{鍵|形}} に結果を入れて manuscript.md と manuscript.pdf を作る。--check は保存した原稿と比べるだけ"""
-import json, re, sys
+import json, math, re, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -7,7 +7,7 @@ RES = HERE.parent / "results"
 HOLE = re.compile(r"\{\{([A-Za-z0-9_.]+)\|([a-z0-9]+)\}\}")
 
 
-FORMATS = {"n": lambda v: f"{v:,.0f}", "d": lambda v: f"{v:.1f}", "g": lambda v: f"{v:.2f}", "t": str}
+FORMATS = {"n": lambda v: f"{v:,.0f}", "d": lambda v: f"{v:.1f}", "g": lambda v: f"{v:.3f}", "c": lambda v: f"{math.ceil(100 * v) / 100:.2f}", "t": str}
 CSS = """@page{size:A4;margin:2.5cm;@bottom-center{content:counter(page);font-size:9pt}}
 body{font-family:"Times New Roman",Times,serif;font-size:11pt;line-height:1.5}
 h1{font-size:16pt;text-align:center}h2{font-size:13.5pt;margin-top:1.4em}h3{font-size:11.5pt;margin-top:1.1em}
@@ -38,6 +38,8 @@ def values():
               "missing": max(n for v in d["missing_days"].values() for n in v), "gap": max(d["largest_gap_from_published_normal"].values()),
               "suttsu_rise": rise("suttsu"), "ishigaki_rise": rise("ishigaki"),
               **{f"{s}_{n}": f(days[s].values()) for s in st for n, f in (("min", min), ("max", max))},
+              "then_max": max(abs(p[s]["same_calculation_in_1901_1930"][e]) for s in st for e in ("smallest", "largest")),
+              **{f"low_{s}": p[s]["median_if_early_records_read"]["-0.5"] for s in st}, **{f"high_{s}": p[s]["median_if_early_records_read"]["+0.5"] for s in st},
               **{f"block_low_{s}": min(b["low"] for b in p[s]["blocks_of_years"].values()) for s in st}}
     return d
 
@@ -64,7 +66,7 @@ def pdf(text):
         return markdown.markdown(p.read_text(), extensions=["tables"]) if m.group(1) == "Table" else f'<img src="{p.resolve().as_uri()}">'
     body = re.sub(r"<p>\[\[(Table|Figure) \d+: (.+?)\]\]</p>", put, body)
     body = re.sub(r"(<p><strong>(?:Table|Figure) \d+\.</strong>.*?</p>\s*(?:<table>.*?</table>|<img [^>]*>))", r'<div class="keep">\1</div>', body, flags=re.S)
-    HTML(string=f'<html lang="en"><head><meta charset="utf-8"><title>The moving temperature of higan</title><style>{CSS}</style></head><body>{body}</body></html>').write_pdf(HERE / "manuscript.pdf")
+    HTML(string=f'<html lang="en"><head><meta charset="utf-8"><title>The temperature of higan, then and now</title><style>{CSS}</style></head><body>{body}</body></html>').write_pdf(HERE / "manuscript.pdf")
 
 
 if __name__ == "__main__":
