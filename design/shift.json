@@ -1,0 +1,98 @@
+[
+ {
+  "season": "heat",
+  "warming": 0.0,
+  "true_days": 0.0,
+  "never": 0.0,
+  "bias": 0.1,
+  "sd": 1.84,
+  "years": {
+   "width": 6.82,
+   "coverage": 0.9375
+  },
+  "years_and_stations": {
+   "width": 7.27,
+   "coverage": 0.9375
+  }
+ },
+ {
+  "season": "cold",
+  "warming": 0.0,
+  "true_days": -0.0,
+  "never": 0.0,
+  "bias": 0.04,
+  "sd": 2.29,
+  "years": {
+   "width": 8.78,
+   "coverage": 0.95
+  },
+  "years_and_stations": {
+   "width": 9.04,
+   "coverage": 0.95
+  }
+ },
+ {
+  "season": "heat",
+  "warming": 1.0,
+  "true_days": 6.3,
+  "never": 0.0,
+  "bias": 0.14,
+  "sd": 1.66,
+  "years": {
+   "width": 6.21,
+   "coverage": 0.9375
+  },
+  "years_and_stations": {
+   "width": 6.69,
+   "coverage": 0.9625
+  }
+ },
+ {
+  "season": "cold",
+  "warming": 1.0,
+  "true_days": 7.1,
+  "never": 0.0,
+  "bias": 0.2,
+  "sd": 2.74,
+  "years": {
+   "width": 10.06,
+   "coverage": 0.9375
+  },
+  "years_and_stations": {
+   "width": 10.72,
+   "coverage": 0.95
+  }
+ },
+ {
+  "season": "heat",
+  "warming": 1.5,
+  "true_days": 9.2,
+  "never": 0.0,
+  "bias": 0.09,
+  "sd": 1.62,
+  "years": {
+   "width": 6.03,
+   "coverage": 0.95
+  },
+  "years_and_stations": {
+   "width": 6.6,
+   "coverage": 0.975
+  }
+ },
+ {
+  "season": "cold",
+  "warming": 1.5,
+  "true_days": 11.0,
+  "never": 0.023,
+  "bias": 0.15,
+  "sd": 2.83,
+  "years": {
+   "width": 11.34,
+   "coverage": 0.9375
+  },
+  "years_and_stations": {
+   "width": 12.74,
+   "coverage": 0.95
+  }
+ }
+]

@@ -58,7 +58,7 @@ def f5():
         t = need(f"check/reader-{n}.txt").read_text()
         if sha not in t:
             return f"係 {n} が読んだのは今の原稿ではない"
-        if "意味: 答えている" not in t or "言い切り: していない" not in t:
+        if any(x not in t for x in ("問い: 答えている", "意味: 曲げていない", "言い切り: していない")):
             return f"係 {n} の判定が合格でない"
 
 
