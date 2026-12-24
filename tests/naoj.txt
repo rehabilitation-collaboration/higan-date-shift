@@ -1,0 +1,7 @@
+# season date time (JST), NAOJ Reki Yoko 2025-2027, read on 2026-12-24
+cold 2025-03-20 18:01
+heat 2025-09-23 03:19
+cold 2026-03-20 23:46
+heat 2026-09-23 09:05
+cold 2027-03-21 05:25
+heat 2027-09-23 15:02

@@ -1,0 +1,6 @@
+{
+ "source": "Japan Meteorological Agency, https://www.data.jma.go.jp/stats/etrn/",
+ "daily_mean_temperature": "1901-1930 and 1991-2020, 13 stations, downloaded 2026-12-24",
+ "published_normals": "1991-2020, downloaded 2026-12-25",
+ "sha256": "1a9c8e07503ca6f6de84598aea54017dab9dc4c9ea62a305eec4ac4e551495ad"
+}
