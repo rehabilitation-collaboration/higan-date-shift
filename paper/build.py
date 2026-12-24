@@ -7,7 +7,7 @@ RES = HERE.parent / "results"
 HOLE = re.compile(r"\{\{([A-Za-z0-9_.]+)\|([a-z0-9]+)\}\}")
 
 
-FORMATS = {"n": lambda v: f"{v:,.0f}", "d": lambda v: f"{v:.1f}", "g": lambda v: f"{v:.3f}", "c": lambda v: f"{math.ceil(100 * v) / 100:.2f}", "t": str}
+FORMATS = {"n": lambda v: f"{v:,.0f}", "d": lambda v: f"{v:.1f}", "g": lambda v: f"{v:.3f}", "c": lambda v: f"{math.ceil(100 * v) / 100:.2f}", "f": lambda v: f"{math.floor(10 * v) / 10:.1f}", "t": str}
 CSS = """@page{size:A4;margin:2.5cm;@bottom-center{content:counter(page);font-size:9pt}}
 body{font-family:"Times New Roman",Times,serif;font-size:11pt;line-height:1.5}
 h1{font-size:16pt;text-align:center}h2{font-size:13.5pt;margin-top:1.4em}h3{font-size:11.5pt;margin-top:1.1em}

@@ -10,11 +10,11 @@ Running title: The temperature of higan, then and now
 
 ## Abstract
 
-Background: A Japanese proverb says that heat and cold last until higan, the seven days centred on each equinox. The equinox stays in place while the climate warms. We asked how many days from the equinox the temperature of higan a century ago now comes.
+Background: A Japanese proverb says that lingering heat and cold ease by higan, the seven days centred on each equinox. The equinox stays in place while the climate warms. We asked how many days from the equinox the temperature of higan a century ago now comes.
 
 Methods: We used daily mean temperatures at 13 stations of the Japan Meteorological Agency, from Hokkaido to Okinawa. For 1901–1930 and 1991–2020 we made daily normals by the agency's method. At each station, the reference was the mean temperature of the higan week in 1901–1930. We found the day on which the 1991–2020 normal reaches it, after the summer peak or the winter trough. The main analysis was fixed before the calculation.
 
-Results: The autumn reference temperature now comes 8.9 days after the equinox (median of stations; 95% CI 4.9 to 12.4), around 2 October. The spring reference temperature now comes 11.0 days before the equinox (6.6 to 17.9), around 10 March. The dates lay on the warm side of the equinox at all 13 stations in both seasons, by 3.2 to 18.3 days in autumn and 6.3 to 21.8 days in spring. The early records were not corrected for changes in observation.
+Results: The autumn reference temperature now comes 8.9 days after the equinox (median of stations; 95% CI 4.9 to 12.4), around 2 October. The spring reference temperature now comes 11.0 days before the equinox (6.6 to 17.9), around 10 March. At all 13 stations, the dates were after the equinox in autumn (3.2 to 18.3 days) and before it in spring (6.3 to 21.8 days). An error of 0.5 °C in the early records, which were not corrected, would change the medians by about 3 to 6 days.
 
 Conclusions: At the median of these stations, the temperatures of early 20th-century higan now come after the autumn higan week and before the spring one. We did not test whether the proverb is true.
 
@@ -22,25 +22,25 @@ Keywords: weather proverb; equinox; higan; seasonal timing; climate change; Japa
 
 ## Introduction
 
-"Atsusa samusa mo higan made" is a common Japanese proverb: heat and cold last until higan. Higan is a Buddhist observance of seven days, from three days before each equinox to three days after [1]. A standard dictionary explains that lingering heat weakens markedly by the autumn higan, and lingering cold eases by the spring one. Its earliest cited source is a collection of 1797 [2]. In 1883 a member of the Meteorological Society of Japan defended the proverb by the lag of temperature behind the sun [3].
+"Atsusa samusa mo higan made" is a common Japanese proverb. Its words are "heat and cold, too, until higan", and its meaning is that they ease by then. Higan is a Buddhist observance of seven days, from three days before each equinox to three days after [1]. A standard dictionary explains that even severe lingering heat weakens markedly by the autumn higan, and that even severe lingering cold eases still further around the spring one. Its earliest cited source is a collection of 1797 [2]. In 1883 a member of the Meteorological Society of Japan defended the proverb by the lag of temperature behind the sun [3].
 
 The equinoxes hardly move in the calendar, but temperature has changed. The annual mean temperature of Japan has risen by 1.44 °C per century since 1898 [4]. A rise in temperature can be read as a shift in seasonal timing: the same temperature comes later in autumn and earlier in spring [5]. In China, the temperatures typical of the solar terms, a set of traditional calendar dates, came 5 to 6 days later around autumn and more than 6 days earlier around spring over 1960 to 2008 [6]. Chinese proverbs tied to calendar dates have been studied in the same spirit [7]. In a limited search we found no such study of the Japanese proverb.
 
-The proverb gives no temperature. We therefore did not ask whether it is true. We took the temperature of higan in the early 20th century at each place as a reference, and asked how many days from the equinox that temperature now comes.
+The proverb gives no temperature, and a proverb scholar notes that it is about how warm or cold the air feels [8]. We measured only air temperature, and did not ask whether the proverb is true. We took the temperature of higan in the early 20th century at each place as a reference, and asked how many days from the equinox that temperature now comes.
 
 ## Methods
 
 ### Data
 
-The Japan Meteorological Agency calculates the national mean temperature from 15 stations with long records, little influence of urbanization and even regional spread [8]. We left out Miyazaki and Iida, where the agency corrects for station moves in 2000 and 2002 [8]. We did not trace moves of the other stations before that. For the other 13 we used daily mean temperatures from the agency's website [9]. We used values marked as nearly complete and treated those marked as insufficient as missing. No station lacked more than 15 days in either period.
+The Japan Meteorological Agency calculates the national mean temperature from 15 stations with long records, little influence of urbanization and even regional spread [9]. We left out Miyazaki and Iida, where the agency corrects for station moves in 2000 and 2002 [9]. We did not trace moves of the other stations before that. For the other 13 we used daily mean temperatures from the agency's website [10]. We used values marked as nearly complete and treated those marked as insufficient as missing. No station lacked more than 15 days in either period.
 
 ### Daily normals
 
-Daily normals are 30-year averages for each calendar day. We compared 1901–1930 with 1991–2020, the period of the agency's current normals. Following the agency's guidelines, we averaged each calendar day over the 30 years, without 29 February, and smoothed the result with a 9-day running mean applied three times [10]. The largest difference between our 1991–2020 normals and those published by the agency to one decimal place was 0.051 °C.
+Daily normals are 30-year averages for each calendar day. We compared 1901–1930 with 1991–2020, the period of the agency's current normals. Following the agency's guidelines, we averaged each calendar day over the 30 years, without 29 February, and smoothed the result with a 9-day running mean applied three times [11]. The largest difference between our 1991–2020 normals and those published by the agency to one decimal place was 0.051 °C.
 
 ### Days from the equinox
 
-The reference temperature was the mean of the 1901–1930 normal over the seven days of higan, averaged over the equinox dates of those 30 years. In autumn, we found the day on which the 1991–2020 normal first falls to this temperature after its summer peak. In spring, we found the day on which it first rises to it after its winter trough. We interpolated between days on a straight line. The result is the number of days from the mean equinox date of 1991–2020, given as days after it in autumn and days before it in spring. Both are the warm side of the equinox. Calendar dates are rounded to the nearest day. Equinox dates in Japan Standard Time came from a published algorithm [11].
+The reference temperature was the mean of the 1901–1930 normal over the seven days of higan, averaged over the equinox dates of those 30 years. In autumn, we found the day on which the 1991–2020 normal first falls to this temperature after its summer peak. In spring, we found the day on which it first rises to it after its winter trough. We interpolated between days on a straight line. The result is the number of days from the mean equinox date of 1991–2020, given as days after it in autumn and days before it in spring. These are the directions expected from warming. Calendar dates are rounded to the nearest day. Equinox dates in Japan Standard Time came from a published algorithm [12].
 
 A station whose winter no longer reached the spring reference temperature would have been kept and ranked as the largest value. This did not happen.
 
@@ -52,21 +52,21 @@ Before the calculation we tested the method on artificial data, with variation t
 
 ### Planning and earlier work
 
-We wrote down the meaning of the proverb and the method, and saved them in version control, before the calculation. The study was not registered. It was not our first look at these data. An earlier paper, based on statistical change points at eight other stations, has been retracted [12]. We then measured when the warmest and coldest 91 days of the year end at the present stations, and set that analysis aside unpublished because it did not match the meaning of the proverb. After seeing the present results, we added the median rise in temperature during higan and five checks. We repeated the calculation within 1901–1930, left out one station at a time, resampled years only, resampled blocks of 3, 5 and 10 years, and assumed errors of 0.5 °C in the early records.
+We wrote down the meaning of the proverb and the method, and saved them in version control, before the calculation. The study was not registered. It was not our first look at these data. An earlier paper, based on statistical change points at eight other stations, has been retracted [13]. We then measured when the warmest and coldest 91 days of the year end at the present stations, and set that analysis aside unpublished because it did not match the meaning of the proverb. After seeing the present results, we added the median rise in temperature during higan and five checks. We repeated the calculation within 1901–1930, left out one station at a time, resampled years only, resampled blocks of 3, 5 and 10 years, and assumed errors of 0.5 °C in the early records.
 
 ## Results
 
 In autumn, the temperature of higan in 1901–1930 now comes 8.9 days after the equinox (95% CI 4.9 to 12.4), around 2 October. In spring, it now comes 11.0 days before the equinox (6.6 to 17.9), around 10 March. Both intervals lie wholly outside the higan week.
 
-The dates lay on the warm side of the equinox at all 13 stations in both seasons, and no station's interval included zero (Table 1, Figure 1). The differences were smallest at Suttsu, at 3.2 days in autumn and 6.3 in spring. They were largest at Ishigakijima, at 18.3 and 21.8 days. The temperature of the higan week itself was higher than in 1901–1930 by a median of 1.3 °C in autumn and 1.5 °C in spring.
+At all 13 stations, the date was after the equinox in autumn and before it in spring, and no station's interval included zero (Table 1, Figure 1). The differences were smallest at Suttsu, at 3.2 days in autumn and 6.3 in spring. They were largest at Ishigakijima, at 18.3 and 21.8 days. The temperature of the higan week itself was higher than in 1901–1930 by a median of 1.3 °C in autumn and 1.5 °C in spring.
 
-The checks did not change this picture. Within 1901–1930 the same calculation gave dates within 0.13 days of the equinox at every station, so the differences above arose between the two periods. Leaving out any one station gave medians of 8.6 to 9.1 days in autumn and 10.9 to 11.2 days in spring. Resampling years only, for these 13 stations, gave intervals of 5.6 to 12.1 and 6.7 to 17.9 days. With blocks of years, the lower limits were at least 4.6 and 6.9 days.
+The checks did not change this picture. Within 1901–1930 the same calculation gave dates within 0.13 days of the equinox at every station, so the differences above arose between the two periods. Leaving out any one station gave medians of 8.6 to 9.1 days in autumn and 10.9 to 11.2 days in spring. Resampling years only, for these 13 stations, gave intervals of 5.6 to 12.1 and 6.7 to 17.9 days. With blocks of years, the lower limits were at least 4.5 and 6.8 days.
 
 The results were more sensitive to the early records. If these had read 0.5 °C too low at every station, the medians would be 5.9 days in autumn and 7.4 in spring. If they had read 0.5 °C too high, the medians would be 12.5 and 16.9 days.
 
 ## Discussion
 
-Someone who waited for the coolness of an early 20th-century autumn higan would now wait until about the start of October. The direction is what a warming climate would give, and it was the same at every station.
+The mean temperature of an early 20th-century autumn higan now comes around the start of October, and that of a spring higan around 10 March. The direction is what a warming climate would give, and it was the same at every station.
 
 The number of days depends on two things: how much the temperature rose, and how fast the season changes at that time of year [5]. A given rise moves the date further where temperature changes slowly from day to day. Suttsu and Ishigakijima show the difference. Autumn higan warmed by 0.6 °C at Suttsu and 1.3 °C at Ishigakijima, about twice as much, but the date moved almost six times as far. For the same reason, days are easier to picture than degrees but can make the change look larger in places with mild seasons.
 
@@ -80,7 +80,7 @@ In conclusion, at the median of these stations, the temperatures of early 20th-c
 
 ## Declarations
 
-**Relation to a retracted paper:** This is a new study with a new question, other stations and another method. It does not correct or replace our earlier paper on the same proverb (EarthArXiv, doi:10.31223/X5XZ0F), which was retracted in December 2026 [12].
+**Relation to a retracted paper:** This is a new study with a new question, other stations and another method. It does not correct or replace our earlier paper on the same proverb (EarthArXiv, doi:10.31223/X5XZ0F), which was retracted in December 2026 [13].
 
 **Use of AI:** Claude Opus 5.6 (Anthropic) proposed the design, wrote the code, ran the analyses and drafted the text under the direction of the author, who chose the topic and the question and approved the design and the main statements. Claude Sonnet 5.6 helped to search the literature and check the references. ChatGPT (OpenAI) and separate Claude sessions reviewed the design and the draft. The author takes responsibility for the content.
 
@@ -92,7 +92,7 @@ In conclusion, at the median of these stations, the temperatures of early 20th-c
 
 **Funding:** This research received no external funding.
 
-**Data and code availability:** The temperatures are available from the Japan Meteorological Agency [9]. The code, the design saved before the calculation, a list of additions to it, the results and a checksum of the data are at https://github.com/rehabilitation-collaboration/higan-date-shift.
+**Data and code availability:** The temperatures are available from the Japan Meteorological Agency [10]. The code, the design saved before the calculation, a list of additions to it, the results and a checksum of the data are at https://github.com/rehabilitation-collaboration/higan-date-shift.
 
 ## References
 
@@ -103,11 +103,12 @@ In conclusion, at the median of these stations, the temperatures of early 20th-c
 5. Burrows MT, Schoeman DS, Buckley LB, et al. The pace of shifting climate in marine and terrestrial ecosystems. Science. 2011;334(6056):652-655. doi:10.1126/science.1210288
 6. Qian C, Yan Z, Fu C. Climatic changes in the Twenty-four Solar Terms during 1960–2008. Chin Sci Bull. 2012;57(2-3):276-286. doi:10.1007/s11434-011-4724-4
 7. Guo J. Data and code for "Climate change is decoupling fixed calendrical knowledge from the natural events it once predicted" [data set]. Zenodo; 2026. https://zenodo.org/records/23591019
-8. Japan Meteorological Agency. How the mean temperature anomaly of Japan is calculated (in Japanese). https://www.data.jma.go.jp/cpdinfo/temp/clc_jpn.html. Accessed 24 December 2026.
-9. Japan Meteorological Agency. Past weather data (in Japanese). https://www.data.jma.go.jp/stats/etrn/. Downloaded 24 and 25 December 2026 and processed by the author.
-10. Japan Meteorological Agency. Guidelines for meteorological observation statistics (in Japanese). https://www.data.jma.go.jp/stats/data/kaisetu/shishin/shishin_all.pdf. Accessed 25 December 2026.
-11. Meeus J. Astronomical Algorithms. 2nd ed. Richmond, VA: Willmann-Bell; 1998. Chapter 27.
-12. Shirai M. Atsusa samusa mo higan made: statistical validation of a Japanese weather proverb across eight stations over 76 years. EarthArXiv; 2026. doi:10.31223/X5XZ0F. Retracted December 2026.
+8. Kitamura Y. The background of "Atsusa samusa mo higan made" (in Japanese). Kotowaza Kanyoku no Hyakka Jiten; 2024. https://proverb-encyclopedia.com/atusasamusamohiganmade-haikei/. Accessed 24 December 2026.
+9. Japan Meteorological Agency. How the mean temperature anomaly of Japan is calculated (in Japanese). https://www.data.jma.go.jp/cpdinfo/temp/clc_jpn.html. Accessed 24 December 2026.
+10. Japan Meteorological Agency. Past weather data (in Japanese). https://www.data.jma.go.jp/stats/etrn/. Downloaded 24 and 25 December 2026 and processed by the author.
+11. Japan Meteorological Agency. Guidelines for meteorological observation statistics (in Japanese). https://www.data.jma.go.jp/stats/data/kaisetu/shishin/shishin_all.pdf. Accessed 25 December 2026.
+12. Meeus J. Astronomical Algorithms. 2nd ed. Richmond, VA: Willmann-Bell; 1998. Chapter 27.
+13. Shirai M. Atsusa samusa mo higan made: statistical validation of a Japanese weather proverb across eight stations over 76 years. EarthArXiv; 2026. doi:10.31223/X5XZ0F. Retracted December 2026.
 
 ## Table and figure
 
