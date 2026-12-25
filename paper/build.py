@@ -15,7 +15,8 @@ h1{font-size:16pt;text-align:center}h2{font-size:13.5pt;margin-top:1.4em}h3{font
 h2,h3{page-break-after:avoid}p{margin:0 0 .7em}ol li{overflow-wrap:anywhere;margin-bottom:.3em}
 table{border-collapse:collapse;width:100%;font-size:7.5pt;line-height:1.3;margin:.4em 0 1.2em}
 th,td{border-bottom:.5px solid #999;padding:3px 5px;text-align:left;vertical-align:top}td:nth-child(6),td:nth-child(10){white-space:nowrap}th{border-top:1px solid #000;border-bottom:1px solid #000}
-img{display:block;max-width:100%;margin:.5em auto 1.2em}.keep{page-break-inside:avoid}"""
+img{display:block;max-width:100%;margin:.5em auto 1.2em}.keep{page-break-inside:avoid}.cover{page-break-after:always;padding-top:4cm}"""
+STATUS = "This is a non-peer-reviewed preprint submitted to EarthArXiv. It has not been submitted to a journal."
 
 
 def values():
@@ -67,7 +68,8 @@ def pdf(text):
         return markdown.markdown(p.read_text(), extensions=["tables"]) if m.group(1) == "Table" else f'<img src="{p.resolve().as_uri()}">'
     body = re.sub(r"<p>\[\[(Table|Figure) \d+: (.+?)\]\]</p>", put, body)
     body = re.sub(r"(<p><strong>(?:Table|Figure) \d+\.</strong>.*?</p>\s*(?:<table>.*?</table>|<img [^>]*>))", r'<div class="keep">\1</div>', body, flags=re.S)
-    HTML(string=f'<html lang="en"><head><meta charset="utf-8"><title>The temperature of higan, then and now</title><style>{CSS}</style></head><body>{body}</body></html>').write_pdf(HERE / "manuscript.pdf")
+    head = body[:body.index("<p>Running title")]
+    HTML(string=f'<html lang="en"><head><meta charset="utf-8"><title>The temperature of higan, then and now</title><style>{CSS}</style></head><body><div class="cover">{head}<p><strong>{STATUS}</strong></p></div>{body}</body></html>').write_pdf(HERE / "manuscript.pdf")
 
 
 if __name__ == "__main__":
