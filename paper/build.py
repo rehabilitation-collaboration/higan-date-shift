@@ -13,7 +13,7 @@ body{font-family:"Times New Roman",Times,serif;font-size:11pt;line-height:1.5}
 h1{font-size:16pt;text-align:center}h2{font-size:13.5pt;margin-top:1.4em}h3{font-size:11.5pt;margin-top:1.1em}
 h2,h3{page-break-after:avoid}p{margin:0 0 .7em}ol li{overflow-wrap:anywhere;margin-bottom:.3em}
 table{border-collapse:collapse;width:100%;font-size:7.5pt;line-height:1.3;margin:.4em 0 1.2em}
-th,td{border-bottom:.5px solid #999;padding:3px 5px;text-align:left;vertical-align:top}th{border-top:1px solid #000;border-bottom:1px solid #000}
+th,td{border-bottom:.5px solid #999;padding:3px 5px;text-align:left;vertical-align:top}td:nth-child(6),td:nth-child(10){white-space:nowrap}th{border-top:1px solid #000;border-bottom:1px solid #000}
 img{display:block;max-width:100%;margin:.5em auto 1.2em}.keep{page-break-inside:avoid}"""
 
 
